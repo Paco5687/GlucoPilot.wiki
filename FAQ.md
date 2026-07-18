@@ -37,6 +37,15 @@ feature sends (computed summaries, or lab images for extraction) goes out.
 `docker compose exec glucopilot python -m server.reset_password`, or use the
 reset flow linked from the login page.
 
+**Where do in-app bug reports go?**
+The "Report a bug" button files a GitHub issue with useful context (page,
+recent navigation, time — never your health data). If you configure a GitHub
+token in Settings, your instance creates the issue directly (and adds it to a
+project board if set). Without a token, the button opens the project's GitHub
+issue tracker pre-filled, and the issue is created under your own GitHub
+account. Self-hosting for others? Point it at your own repo in Settings so
+their reports go to you.
+
 **Is it affiliated with Dexcom / Tandem / Oura / etc.?**
 No. GlucoPilot is an independent open-source project and is not affiliated with
 or endorsed by any of the device or service vendors it integrates with.
