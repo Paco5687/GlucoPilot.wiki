@@ -1,9 +1,11 @@
 # GlucoPilot Wiki
 
 A self-hosted, single-user personal health platform centered on Type 1 diabetes.
-It unifies glucose, insulin, wearables, cycle, and lab data into one private app
-with analysis, AI narratives, a printable clinician report, and a read-only
-doctor login. Everything runs on **your** server with **your** keys.
+It unifies glucose, insulin, wearables, cycle, lab work, and a daily symptom
+journal into one private app — then lets you **talk to all of it**. The
+centerpiece is a health **Companion**: a chat grounded in your real data that
+remembers your lived experience and reasons across every domain. Everything runs
+on **your** server with **your** keys.
 
 > ⚕️ **Not a medical device.** GlucoPilot is for personal data exploration and
 > education. It does not diagnose, recommend insulin dosing, or control any
@@ -11,8 +13,9 @@ doctor login. Everything runs on **your** server with **your** keys.
 
 ## Start here
 
-- **[[Getting Started]]** — deploy it and complete first-run setup.
-- **[[Connecting Data Sources]]** — Dexcom, Nightscout, Tandem, Glooko, Oura, Fitbit, imports.
+- **[[Getting Started]]** — run it locally in one command, or deploy on a server.
+- **[[The Companion]]** — the health chat that reasons across all your data.
+- **[[Connecting Data Sources]]** — Dexcom, Nightscout, Tandem, Glooko, Oura, Google Health, imports.
 - **[[AI and Privacy]]** — choose a cloud provider or run everything locally.
 - **[[Sharing With Your Doctor]]** — provider logins and the Visit Report.
 - **[[FAQ]]**
@@ -21,14 +24,16 @@ doctor login. Everything runs on **your** server with **your** keys.
 
 | Area | Summary |
 |---|---|
+| **Companion** | a chat grounded in your real records — remembers what you tell it, keeps multiple threads, switches between a fast and a deeper local model |
+| **Overview** | a cross-domain AI summary that spots connections across your whole picture |
 | **Glucose** | real-time (Dexcom Share) + history; TIR/GMI/CV, AGP, a zoomable Explorer chart |
-| **Insulin / pump** | boluses, basal, suspends from Tandem Source or Glooko |
-| **Wearables** | Oura (sleep/HRV/temperature) and Fitbit (steps/HR/SpO₂) |
+| **Insulin / pump** | boluses, basal, suspends from Tandem Source or Glooko; TDD, estimated resistance, absorption stats |
+| **Wearables** | Oura (sleep/HRV/temperature) and Fitbit / Google Health (steps/HR/sleep/SpO₂), incl. near-real-time heart rate |
 | **Cycle** | phases inferred automatically from Oura nightly temperature |
+| **Symptom journal** | a nightly check-in (severity, duration, notes) woven into the AI and the report |
 | **Patterns & Insights** | recurring highs/lows, post-meal spikes, dawn phenomenon; cross-domain correlations |
-| **AI Analyst** | chat grounded in your own computed data |
-| **Records** | upload lab PDFs/photos → extracted into per-analyte trend charts |
-| **Visit Report** | printable 90-day clinical summary with an AI "quarter in review" |
+| **Records** | upload lab PDFs/photos → extracted and grouped into per-analyte trend charts |
+| **Visit Report** | printable 90-day clinical summary (conditions, meds, labs, symptoms) + an AI "quarter in review" |
 
 ## Design principles
 

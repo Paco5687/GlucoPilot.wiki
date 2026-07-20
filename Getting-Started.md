@@ -1,13 +1,25 @@
 # Getting Started
 
-## Requirements
+You only need **Docker**. A GPU for local AI is optional — a cloud API key works
+fine, and the app runs with no AI at all (those features just stay idle).
 
-- A machine with Docker + Docker Compose.
-- A domain with HTTPS in front of the app (OAuth redirect URIs require HTTPS).
-  Any reverse proxy works; the repo ships Traefik labels.
-- Optionally, a GPU for local AI — **not required**; a cloud API key works fine.
+## Easiest — run it on your own machine
 
-## Install
+```bash
+git clone https://github.com/Paco5687/GlucoPilot.git glucopilot
+cd glucopilot
+./install.sh
+```
+
+The installer checks Docker, generates your config (with a random secret key),
+asks a couple of quick questions (port, timezone, an optional AI key), starts the
+app, and prints the link — usually `http://localhost:8000`. Open it, create your
+login, and finish setup on the **Settings** page. That's the whole thing.
+
+## Server deploy (domain + HTTPS)
+
+For a public deployment, HTTPS is required (the OAuth data-source redirects need
+it). Any reverse proxy works; the repo ships Traefik labels.
 
 ```bash
 git clone https://github.com/Paco5687/GlucoPilot.git glucopilot
@@ -26,7 +38,7 @@ Everything else — integration credentials, AI provider — is entered later in
 app's **Settings** page and stored in the database.
 
 ```bash
-docker compose up -d --build
+docker compose up -d          # prebuilt image; add --build to build from source
 ```
 
 Open your `APP_PUBLIC_URL`. On first visit you create the admin username and

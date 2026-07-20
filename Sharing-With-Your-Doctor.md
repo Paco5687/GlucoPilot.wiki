@@ -23,12 +23,15 @@ write access with a 403. Remove a login anytime to revoke access.
 The **Visit Report** page compiles a printable clinical summary over a chosen
 window (30 / 90 / 180 days):
 
+- **Clinical picture** — diagnosed conditions, current medications & supplements,
+  and allergies (entered once in Settings).
 - **Glucose** — average, GMI, time-in-range breakdown, and an AGP (ambulatory
   glucose profile) of a typical day.
 - **Insulin** — daily totals, bolus/basal split, carbs.
 - **Cycle × glucose** — per-phase time-in-range and average glucose.
 - **Sleep / recovery** — Oura and Fitbit averages.
 - **Labs** — latest values with reference ranges, flags, and trends.
+- **Symptoms** — what you've logged in the symptom journal (frequency and severity).
 - **"Quarter in review"** — an AI narrative that ties it together as
   observations to discuss, framed as non-diagnostic.
 

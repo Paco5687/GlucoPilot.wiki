@@ -41,10 +41,12 @@ Register an app at cloud.ouraring.com, put client ID/secret in Settings, registe
 redirect `{APP_PUBLIC_URL}/oura-callback`, then Connect on Connections. Oura's
 nightly temperature also **drives automatic menstrual-cycle inference**.
 
-### Fitbit
-Register a **Personal** app at dev.fitbit.com, redirect
-`{APP_PUBLIC_URL}/fitbit-callback`, credentials in Settings. Syncs steps,
-resting HR, sleep, SpO₂, breathing rate, skin temperature.
+### Fitbit / Google Health
+Fitbit device data — steps, heart rate (incl. **near-real-time** intraday HR on
+the dashboard), sleep, SpO₂, breathing rate. Connect via **Google Health**
+(Fitbit's successor API) on the Connections page, or the legacy Fitbit app
+(redirect `{APP_PUBLIC_URL}/fitbit-callback`, credentials in Settings). New
+setups should use Google Health.
 
 ## Imports
 

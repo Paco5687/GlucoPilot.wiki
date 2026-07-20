@@ -1,8 +1,9 @@
 # AI and Privacy
 
-GlucoPilot's AI features — the **AI Analyst**, pattern/insight narratives,
-**lab-report reading**, and the **Visit Report** — run through a provider you
-choose on **Settings → AI**. Three options, all first-class:
+GlucoPilot's AI features — the **[[Companion]]**, cross-domain Overview,
+pattern/insight narratives, **lab-report reading**, and the **Visit Report** —
+run through a provider you choose on **Settings → AI**. Three options, all
+first-class:
 
 ## Cloud (no GPU needed)
 

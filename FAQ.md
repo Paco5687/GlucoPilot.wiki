@@ -9,6 +9,12 @@ No. Pick a cloud AI provider (Anthropic or OpenAI) and paste a key. A local GPU
 model is an option for full privacy, not a requirement. You can also run with no
 AI at all — those features just stay idle.
 
+**What's the Companion?**
+A chat grounded in your real data that remembers your lived experience and
+reasons across every domain — glucose, labs, cycle, wearables, meds, symptoms.
+It surfaces patterns and questions for your care team, never diagnoses or dosing.
+See **[[The Companion]]**.
+
 **Can it host my whole family / a clinic?**
 No — it's single-tenant by design (one owner per deployment). Run a separate
 instance per person. It is deliberately **not** built to store other people's
