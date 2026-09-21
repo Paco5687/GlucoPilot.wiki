@@ -29,10 +29,16 @@ community [`tconnectsync`](https://github.com/jwoglom/tconnectsync) library to
 decode boluses, basal, and suspends. Unofficial API — may need updates if Tandem
 changes it.
 
-### Glooko (Tandem & Omnipod 5)
-A failsafe treatment source. Glooko aggregates pump data from Tandem and Omnipod
-5 (Omnipod arrives with ~1-hour delay). Enter your Glooko email/password + region.
-The account must not have 2FA enabled.
+### Glooko (Omnipod 5 & Tandem)
+The first-class source for **Omnipod 5**: boluses, scheduled basal, pod site
+changes, sensor starts, pump-mode (automated/manual) periods, and — via Glooko's
+graph API — **authoritative daily insulin totals that include Automated Mode
+delivery**, which the plain event streams miss. Data arrives with roughly an
+hour's delay. Also works as a Tandem fallback. Enter your Glooko email/password
++ region; the account must not have 2FA enabled.
+
+Daily totals are integrity-checked against the day's programmed basal schedule;
+impossible values (cloud under-reporting) are quarantined rather than averaged.
 
 ## Wearables
 

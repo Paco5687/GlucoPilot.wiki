@@ -2,8 +2,7 @@
 
 GlucoPilot's AI features — the **[[Companion]]**, cross-domain Overview,
 pattern/insight narratives, **lab-report reading**, and the **Visit Report** —
-run through a provider you choose on **Settings → AI**. Three options, all
-first-class:
+run through a provider you choose on **Settings → AI**:
 
 ## Cloud (no GPU needed)
 
@@ -24,14 +23,23 @@ machine. **No health data leaves your server.** Two roles:
 
 | Role | Used for | Requirement |
 |---|---|---|
-| Default model | lab extraction + everyday text | must be **vision-capable** |
-| Report model (optional) | Visit Report narrative only | text; larger = better prose |
+| Default model | everything — lab extraction, the Companion, narratives, the Visit Report | must be **vision-capable** |
+| Deep model (optional) | the Companion's Fast/Deep toggle (which only appears once configured) | text; larger, slower |
 
-The report model is loaded **on demand and unloaded when idle** (e.g. via
+The deep model is loaded **on demand and unloaded when idle** (e.g. via
 Ollama's keep-alive), so a big model doesn't hold GPU memory the rest of the
 time. Full setup — including reaching a host model from the container and
 graceful loading — is in
 [`docs/LOCAL_MODELS.md`](https://github.com/Paco5687/GlucoPilot/blob/main/docs/LOCAL_MODELS.md).
+
+## Advanced: a shared GPU router (TensorBreeze)
+
+If you run a [TensorBreeze](https://github.com/Paco5687/GlucoPilot/blob/main/docs/BREEZE_CONNECTOR.md)
+router on your network, the `breeze` provider routes a small allowlist of short
+text calls to it over a Unix socket — with deterministic context budgeting, no
+retry-and-fallback after dispatch, and never a silent cloud fallback. Vision
+work always stays on the local model. This is for self-hosters who centralize
+GPU scheduling; most people want the plain local or cloud options above.
 
 ## What data goes where
 
@@ -45,6 +53,6 @@ graceful loading — is in
 
 ## Tip
 
-For a privacy-first setup that still gets a great report: run a local vision
-model for day-to-day and lab extraction, and either a larger local model or a
-cloud key just for the occasional Visit Report.
+A single good local vision model covers everything — day-to-day chat, lab
+extraction, and the Visit Report. Add a second, larger model only if you want
+the Companion's Deep mode for occasional focused reasoning.

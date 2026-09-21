@@ -17,17 +17,17 @@ on **your** server with **your** keys.
 - **[[The Companion]]** — the health chat that reasons across all your data.
 - **[[Connecting Data Sources]]** — Dexcom, Nightscout, Tandem, Glooko, Oura, Google Health, imports.
 - **[[AI and Privacy]]** — choose a cloud provider or run everything locally.
-- **[[Sharing With Your Doctor]]** — provider logins and the Visit Report.
+- **[[Sharing With Your Doctor]]** — provider invite links, care-team notes, and the Visit Report.
 - **[[FAQ]]**
 
 ## What it does
 
 | Area | Summary |
 |---|---|
-| **Companion** | a chat grounded in your real records — remembers what you tell it, keeps multiple threads, switches between a fast and a deeper local model |
+| **Companion** | a chat grounded in your real records — remembers what you tell it, keeps multiple threads; an optional second model adds a Fast/Deep toggle |
 | **Overview** | a cross-domain AI summary that spots connections across your whole picture |
 | **Glucose** | real-time (Dexcom Share) + history; TIR/GMI/CV, AGP, a zoomable Explorer chart |
-| **Insulin / pump** | boluses, basal, suspends from Tandem Source or Glooko; TDD, estimated resistance, absorption stats |
+| **Insulin / pump** | boluses, basal, and authoritative daily totals (incl. Omnipod 5 Automated Mode via Glooko); estimated vs measured correction response, time-in-range by pump mode, management-effort ledger |
 | **Wearables** | Oura (sleep/HRV/temperature) and Fitbit / Google Health (steps/HR/sleep/SpO₂), incl. near-real-time heart rate |
 | **Cycle** | phases inferred automatically from Oura nightly temperature |
 | **Symptom journal** | a nightly check-in (severity, duration, notes) woven into the AI and the report |

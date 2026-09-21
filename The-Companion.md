@@ -25,16 +25,27 @@ journal — and it says plainly when data is old or missing.
 
 ## Fast vs Deep
 
-A toggle in the chat header picks which model answers, per message:
+If you configure an optional second, larger model (**Settings → AI → Deep
+model**), a toggle appears in the chat header to pick which model answers, per
+message:
 
-- **Fast** — a quick local model. Great for big-picture questions and everyday
+- **Fast** — the default model. Great for big-picture questions and everyday
   back-and-forth.
-- **Deep** — a larger, slower local model for more thorough reasoning on a
-  focused question.
+- **Deep** — the larger, slower model for more thorough reasoning on a focused
+  question.
 
-Both run through whatever provider you've configured on **Settings → AI**
-(see [[AI and Privacy]]). With a local model, the whole conversation stays on
-your machine.
+With no deep model configured there's no toggle — everything uses the default.
+Both run through whatever provider you've chosen on **Settings → AI** (see
+[[AI and Privacy]]). With a local model, the whole conversation stays on your
+machine.
+
+## Care-team context
+
+Notes your clinicians leave on the **Care notes** page — protocols, routines,
+prescription instructions — are woven into the Companion's context with author
+attribution, so answers can take standing medical guidance into account. And
+providers who sign in through an invite get their **own** Companion threads,
+kept fully separate from yours (your memory panel stays private to you).
 
 ## Good things to ask
 
